@@ -1,0 +1,13 @@
+{
+  "name": "polden-control-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Пульт управления издательством Polden — игры, продюсеры, релизы, сейлы, партнёрская почта и встречи в одном экране.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

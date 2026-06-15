@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Polden · Пульт управления</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">😺</span>
+      <div>
+        <h1>Polden · Пульт управления</h1>
+        <p class="sub" id="subtitle">издательство целиком — игры, продюсеры, релизы, сейлы, почта</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span class="mode-pill" id="modePill">…</span>
+      <span class="updated" id="updated">обновляю…</span>
+      <button id="refreshBtn" title="Перезагрузить данные">⟳</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="kpis" id="kpis"></section>
+
+    <div class="grid">
+      <section class="card span-2" id="pipelineCard">
+        <div class="card-head"><h2>🚀 Пайплайн релизов</h2><span class="hint">ближайшие майлстоуны по всем играм</span></div>
+        <div id="pipeline" class="pipeline"></div>
+      </section>
+
+      <section class="card" id="meetingsCard">
+        <div class="card-head"><h2>📅 Встречи недели</h2><span class="hint" id="meetCount"></span></div>
+        <div id="meetings" class="meetings"></div>
+      </section>
+
+      <section class="card span-2" id="producersCard">
+        <div class="card-head"><h2>🧑‍💼 Продюсеры и их игры</h2><span class="hint">кто за что отвечает + нагрузка</span></div>
+        <div id="producers" class="producers"></div>
+      </section>
+
+      <section class="card" id="inboxCard">
+        <div class="card-head"><h2>✉️ Партнёры и сторы</h2><span class="hint" id="inboxCount"></span></div>
+        <div id="inbox" class="inbox"></div>
+      </section>
+
+      <section class="card span-2" id="gamesCard">
+        <div class="card-head">
+          <h2>🎮 Все игры</h2>
+          <div class="filters" id="stageFilters"></div>
+        </div>
+        <div id="games" class="games"></div>
+      </section>
+
+      <section class="card" id="salesCard">
+        <div class="card-head"><h2>🏷️ Сейлы и фесты</h2><span class="hint">витрина</span></div>
+        <div id="sales" class="sales"></div>
+      </section>
+
+      <section class="card" id="attentionCard">
+        <div class="card-head"><h2>🔥 Требует внимания</h2><span class="hint">просрочено / горит</span></div>
+        <div id="attention" class="attention"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>Polden Control Center · данные: ClickUp + Gmail + Google Calendar</span>
+    <span id="footMode"></span>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
